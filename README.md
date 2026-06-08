@@ -8,7 +8,7 @@ For the main results, figures, and discussion, see [STATS211- Strategic LLM rout
 
 ## Setup
 
-This project was run with Python 3.12.3. Install that version and create a local virtual environment with `uv`:
+This project was run with Python 3.12.3. Install that version and create a local virtual environment using `uv`:
 
 ```bash
 uv python install 3.12.3
